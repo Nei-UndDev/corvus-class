@@ -1,0 +1,42 @@
+/* Jadwal */
+.days { margin: 20px 0 16px; }
+.schedule-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.schedule-head h1 { margin-bottom: 6px; }
+.schedule-head .btn { flex: none; }
+.khusus { margin-top: 32px; }
+.khusus .when-day { margin: 16px 0 8px; }
+.week { display: grid; grid-template-columns: 32px repeat(7, minmax(0, 1fr)) 32px; gap: 4px; margin: 20px 0 8px; }
+.week .week-step { height: auto; min-height: 60px; padding: 0; font-size: 22px; }
+.week-day { position: relative; display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 60px; padding: 6px 0 10px; border: 1px solid var(--line); border-radius: var(--r-ctl); background: var(--surface); color: var(--text-2); font-size: 12px; line-height: 16px; font-weight: 500; cursor: pointer; transition: background-color .15s var(--ease); }
+.week-day b { font-size: 16px; line-height: 20px; font-weight: 500; color: var(--text); }
+.week-day:hover { background: var(--raised); }
+.week-day[aria-pressed="true"] { background: var(--select); border-color: transparent; color: var(--on-select); box-shadow: var(--highlight); }
+.week-day[aria-pressed="true"] b { color: inherit; }
+.week-day .mk { position: absolute; bottom: 4px; display: flex; gap: 3px; }
+.week-day .mk i { width: 4px; height: 4px; border-radius: 50%; background: var(--accent-ink); }
+.week-day .mk i.ujian { background: var(--warn); }
+.week-tools { display: flex; align-items: end; justify-content: space-between; gap: 12px; }
+.jump { max-width: 220px; margin: 0; }
+.jump input { height: 36px; }
+.selected-date { margin: 24px 0 12px; }
+.day-notice { display: grid; gap: 2px; margin-bottom: 12px; padding: 14px 16px; border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--line)); border-left: 4px solid var(--warn); border-radius: var(--r-card); background: color-mix(in srgb, var(--warn) 10%, var(--surface)); }
+.day-notice b { font-weight: 500; }
+.day-notice span { color: var(--muted); font-size: 13px; }
+.exam-upcoming { margin-top: 32px; }
+.exam-row { align-items: center; }
+.exam-date { display: grid; flex: none; width: 66px; gap: 2px; font-size: 13px; line-height: 18px; }
+.exam-date b { color: var(--warn); font-weight: 600; }
+.exam-date span { color: var(--muted); }
+.exam-list { border-color: var(--line); }
+.exam-row { background: transparent; }
+.exam-tag { align-self: center; background: var(--warn); color: var(--on-warn); }
+.exam-note { margin-top: 4px; }
+@media (max-width: 599px) {
+  .schedule-head { align-items: stretch; flex-direction: column; }
+  .schedule-head .btn { width: 100%; }
+}
+@media (max-width: 480px) {
+  .exam-row { flex-wrap: wrap; }
+  .exam-row > .grow { flex: 1 1 calc(100% - 90px); }
+  .exam-tag { margin-left: 78px; }
+}

@@ -1,0 +1,23 @@
+/* Masuk */
+.login-page #app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+}
+.auth.login-card {
+  width: min(100%, 420px);
+  margin: 0;
+  padding: clamp(24px, 5vw, 32px);
+}
+.login-card .brand { margin-bottom: 24px; }
+.login-card h1 { max-width: 20ch; }
+.login-card .lead { max-width: 36ch; }
+.login-card .hint { margin-top: 16px; }
+.login-card .hint a { color: var(--accent-ink); text-decoration: underline; }
+.legal-links { display: grid; gap: 8px; margin-top: 16px; padding: 0; list-style: none; }
+.legal-links a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--r-ctl); background: var(--raised); font-weight: 500; }
+.agree { display: flex; align-items: flex-start; gap: 12px; margin-top: 20px; font-size: 14px; line-height: 20px; font-weight: 400; color: var(--text); }
+.agree input { flex: none; width: 22px; height: 22px; margin: 0; padding: 0; accent-color: var(--accent); }

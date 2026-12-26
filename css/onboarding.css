@@ -1,0 +1,4 @@
+/* Lengkapi profil */
+.pair { display: grid; gap: 0 12px; }
+@media (min-width: 480px) { .pair { grid-template-columns: 1fr 1fr; } }
+.auth .btn.quiet { margin-top: 8px; }

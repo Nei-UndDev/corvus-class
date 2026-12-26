@@ -1,0 +1,18 @@
+/* Absensi */
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sum { margin-top: 20px; padding: 20px; }
+.sum-top { display: flex; align-items: center; gap: 20px; }
+.sum .big { font-size: 20px; line-height: 28px; font-weight: 500; }
+.share { display: flex; gap: 2px; height: 8px; margin-top: 20px; }
+.share i { display: block; min-width: 4px; border-radius: 2px; }
+.legend { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 16px; }
+.legend div { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.legend b { margin-left: auto; font-weight: 500; }
+.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; }
+.s-hadir { background: var(--accent); }
+.s-izin { background: var(--text-2); }
+.s-sakit { background: var(--muted); }
+.s-alpa { background: var(--text); }
+.hist { margin-top: 32px; }
+.st { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
+@media (min-width: 600px) { .legend { grid-template-columns: repeat(4, 1fr); } }

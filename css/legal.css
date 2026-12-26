@@ -1,0 +1,10 @@
+/* Halaman Ketentuan Layanan dan Kebijakan Privasi (publik, tanpa login) */
+main.legal { max-width: 720px; padding-bottom: 64px; animation: none; }
+.legal .brand { margin-bottom: 24px; }
+.legal h2 { margin-top: 32px; }
+.legal p, .legal ul { margin-top: 12px; color: var(--text-2); }
+.legal h1 + p { margin-top: 4px; }
+.legal ul { padding-left: 20px; }
+.legal li + li { margin-top: 8px; }
+.legal a { color: var(--accent-ink); text-decoration: underline; }
+.legal .back { display: inline-block; margin-top: 32px; font-weight: 500; }

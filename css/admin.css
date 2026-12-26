@@ -1,0 +1,10 @@
+/* Admin */
+details.u + details.u { border-top: 1px solid var(--line); }
+details.u summary { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 12px 16px; list-style: none; cursor: pointer; }
+details.u summary::-webkit-details-marker { display: none; }
+details.u[open] summary { background: var(--raised); }
+.u-body { padding: 4px 16px 20px; }
+.u-roles .row { min-height: 48px; padding: 4px 0; }
+.u-add { margin-top: 8px; }
+.u-body .btn.alt { margin-top: 12px; }
+@media (max-width: 599px) { details.u summary { flex-wrap: wrap; } }

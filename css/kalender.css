@@ -1,0 +1,34 @@
+.calendar-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.calendar-head h1 { margin-bottom: 6px; }
+.calendar-summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 20px; padding: 16px 20px; }
+.calendar-summary strong { display: block; font-size: 20px; line-height: 28px; font-weight: 500; }
+.calendar-summary p { color: var(--muted); font-size: 13px; }
+.calendar-timeline { margin-top: 28px; }
+.timeline-month + .timeline-month { margin-top: 28px; }
+.timeline-month h2 { margin-bottom: 12px; text-transform: capitalize; }
+.timeline-list { position: relative; display: grid; gap: 12px; margin: 0; padding: 0 0 0 24px; list-style: none; }
+.timeline-list::before { position: absolute; top: 8px; bottom: 8px; left: 7px; width: 2px; border-radius: 2px; background: var(--line); content: ""; }
+.timeline-item { position: relative; min-width: 0; }
+.timeline-item::before { position: absolute; top: 21px; left: -22px; width: 10px; height: 10px; border: 2px solid var(--surface); border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 1px var(--line); content: ""; }
+.timeline-item.is-current::before { background: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+.timeline-card { display: grid; grid-template-columns: minmax(128px, 0.32fr) minmax(0, 1fr) auto; align-items: center; gap: 16px; min-height: 64px; padding: 14px 16px; }
+.timeline-date { font-size: 13px; line-height: 20px; color: var(--text-2); }
+.timeline-date time { display: block; font-weight: 500; }
+.timeline-title { min-width: 0; font-weight: 500; overflow-wrap: anywhere; }
+.timeline-status { flex: none; }
+.timeline-status.is-current { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--accent-ink); }
+.calendar-note { margin-top: 20px; }
+@media (max-width: 599px) {
+  .calendar-head { align-items: stretch; flex-direction: column; }
+  .calendar-head .btn { width: 100%; }
+  .calendar-summary { align-items: flex-start; flex-direction: column; gap: 4px; padding: 16px; }
+  .calendar-timeline { margin-top: 24px; }
+  .timeline-month + .timeline-month { margin-top: 24px; }
+  .timeline-list { padding-left: 20px; }
+  .timeline-list::before { left: 6px; }
+  .timeline-item::before { left: -18px; }
+  .timeline-card { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; padding: 14px; }
+  .timeline-date { grid-column: 1 / -1; }
+  .timeline-title { grid-column: 1; }
+  .timeline-status { grid-column: 2; grid-row: 2; }
+}

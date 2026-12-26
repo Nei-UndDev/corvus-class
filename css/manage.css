@@ -1,0 +1,16 @@
+/* Dipakai halaman Kelola dan Admin (formulir + daftar pengelolaan) */
+.pad { padding: 20px; }
+.pad h2 { margin-bottom: 4px; }
+.pad .btn[type="submit"] { margin-top: 20px; }
+.pick { margin-top: 16px; }
+.form-row { display: grid; gap: 0 12px; }
+@media (min-width: 600px) { .form-row { grid-template-columns: 1fr 1fr; } }
+textarea { display: block; width: 100%; margin-top: 4px; padding: 12px; border-radius: var(--r-ctl); background: var(--raised); border: 1px solid var(--line); color: var(--text); resize: vertical; }
+.actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.seg.tabs { max-width: 480px; margin-top: 20px; }
+.seg.mini { flex: none; padding: 2px; }
+.seg.mini button { flex: none; min-width: 0; height: 32px; padding: 0 10px; font-size: 13px; }
+
+[hidden] { display: none !important; }
+
+h1 + .muted { margin-top: 4px; }
